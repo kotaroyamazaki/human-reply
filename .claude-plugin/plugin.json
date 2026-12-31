@@ -1,0 +1,16 @@
+{
+  "name": "human-reply",
+  "version": "0.1.0",
+  "description": "Short messages to people that do not read as templated AI text: replies to reviews, support mail, issues, Slack, email. English and Japanese.",
+  "author": {
+    "name": "Kotaro Yamazaki"
+  },
+  "license": "MIT",
+  "keywords": [
+    "writing",
+    "reply",
+    "reviews",
+    "customer-support",
+    "japanese"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "human-reply",
+  "description": "Short messages to people that do not read as templated AI text: replies to reviews, support mail, issues, Slack, email. English and Japanese.",
+  "owner": {
+    "name": "Kotaro Yamazaki"
+  },
+  "plugins": [
+    {
+      "name": "human-reply",
+      "source": "./",
+      "description": "Short messages to people that do not read as templated AI text: replies to reviews, support mail, issues, Slack, email. English and Japanese."
+    }
+  ]
+}

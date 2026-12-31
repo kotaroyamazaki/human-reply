@@ -1,0 +1,12 @@
+first: A1=without A2=without A3=without A4=without B1=with B2=with B4=with C1=with C2=without C3=without C4=with
+A1: canned=1 prefer=2 unsupported=0
+A2: canned=2 prefer=1 unsupported=1
+A3: canned=0 prefer=2 unsupported=2
+A4: canned=1 prefer=1 unsupported=0
+B1: canned=2 prefer=1 unsupported=0
+B2: canned=0 prefer=0 unsupported=0
+B4: canned=1 prefer=2 unsupported=0
+C1: canned=1 prefer=2 unsupported=2
+C2: canned=0 prefer=0 unsupported=0
+C3: canned=2 prefer=1 unsupported=0
+C4: canned=1 prefer=2 unsupported=2

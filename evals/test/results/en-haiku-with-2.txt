@@ -1,0 +1,12 @@
+A1: Thanks, I'd be glad to have you back.
+A2: Thank you for staying with us, and I'm glad your kid liked the bread. It comes from a bakery nearby.
+A3: Sorry you couldn't sleep. The walls between rooms are thin, and I can't fix that, but there are earplugs at the front desk.
+A4: I don't offer pickup from the station, but the bus runs twice an hour, which may help on your next trip. Thanks for telling me.
+B1: Sorry, the next chapter comes out on January 20.
+B2: It's a 0.3 mm fineliner.
+B3: Thanks for taking a look.
+B4: Congratulations on the wedding, and thank you for being a fan for so long. Commissions are closed right now and reopen in April. If April works for you, you're welcome to ask again then.
+C1: I'm sorry this worries you. The elevator will be out of use on the 15th from 10:00 to 12:00 for the inspection, so please plan around that window.
+C2: Sorry about that, I should have told everyone the code had changed. The new code is going into every mailbox today.
+C3: Thank you for inviting me. I have work that day, so I can't make the January get-together, but I hope you all enjoy the hot pot.
+C4: You're welcome. Glad I could help.

@@ -1,0 +1,12 @@
+A1: Thank you so much for staying with us! We hope to welcome you back.
+A2: Thank you for sharing this. We're so glad your family enjoyed their stay, and that the bread at breakfast made such a lovely memory for your kid. It comes from a bakery nearby, so it's always fresh. We hope to see you again!
+A3: We're sorry you couldn't sleep. The walls between rooms are thin, and we're unable to fix that. There are earplugs at the front desk if you'd like them for your next stay.
+A4: Thank you for your feedback. You're right that we're far from the station and there's no pickup. The bus runs twice an hour, which may help with your next trip.
+B1: Thank you so much for your excitement! The next chapter comes out on January 20, so not much longer to wait!
+B2: I use a 0.3 mm fineliner for most of my linework!
+B3: Thanks for taking a look! I appreciate you stopping by.
+B4: Thank you so much, this means a lot to me! Commissions are closed right now, but they'll reopen in April. I'd be honored to work on your welcome board then, so please keep an eye out for the announcement!
+C1: Thanks for asking. The elevator inspection is on the 15th from 10:00 to 12:00, and the elevator will be out of use during that time. I'm sorry for the inconvenience. If you need help getting around that morning, please let me know and I'll see what I can arrange.
+C2: I'm sorry about this morning. The garbage room code changed, and I, as the person on duty, forgot to tell everyone. The new code is going into every mailbox today, and I apologize for the trouble it caused you.
+C3: Thank you for the invitation, and I'm sorry, but I won't be able to make it to the January get-together. I hope you all have a wonderful time with the hot pot!
+C4: You're very welcome! I'm glad I could help. Please let me know if you ever need a hand again.
